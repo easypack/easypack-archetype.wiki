@@ -4,6 +4,12 @@ The EasyPack Archetype project provides a list of Maven archetypes for creating 
 
 All archetypes create a Java project ready to build and run, with a configured pom (including minimum required dependencies) and a Start class for starting the application.
 
+###Usage
+
+The way to use any of the archetypes, is the same for any Maven archetype. 
+
+`mvn archetype:generate -DarchetypeGroupId=com.github.easypack  -DarchetypeArtifactId='archetype-id' -DarchetypeVersion=1.0`
+
 ###Archetypes
 
 * _**easypack-archetype-quickstart**_: for quick starting a project, creates the folders, a configured pom and a Start class.
@@ -13,3 +19,11 @@ All archetypes create a Java project ready to build and run, with a configured p
 * _**easypack-archetype-tomcat**_: creates a project that uses an [embedded Tomcat](http://tomcat.apache.org/), with a configured pom including the minimum required dependencies and a Start class that runs the Tomcat container with a Servlet example.
 
 * _**easypack-archetype-undertow**_: creates a project that uses [Undertow](http://undertow.io/), with a configured pom including the minimum required dependencies and a Start class that runs the Undertow container with a Servlet example.
+
+###Examples
+
+`mvn archetype:generate -DarchetypeGroupId=com.github.easypack  -DarchetypeArtifactId=easypack-archetype-quickstart -DarchetypeVersion=1.0`
+
+`mvn archetype:generate -DarchetypeGroupId=com.github.easypack  -DarchetypeArtifactId=easypack-archetype-jetty -DarchetypeVersion=1.0`
+
+`mvn archetype:generate -DarchetypeGroupId=com.github.easypack  -DarchetypeArtifactId=easypack-archetype-tomcat -DarchetypeVersion=1.0`
