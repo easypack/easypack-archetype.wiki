@@ -2,7 +2,7 @@
 
 The EasyPack Archetype project provides a list of Maven archetypes for creating and configuring projects that use the [EasyPack Maven packagings](https://github.com/easypack/easypack-maven-plugin).
 
-All archetypes create a Java project with a configured pom (including minimum required dependencies) and a Start class that runs the application.
+All archetypes create a Java project ready to build and run, with a configured pom (including minimum required dependencies) and a Start class for starting the application.
 
 ###Archetypes
 
