@@ -10,6 +10,10 @@ The way to use any of the archetypes, is the same for any Maven archetype.
 
 `mvn archetype:generate -DarchetypeGroupId=com.github.easypack  -DarchetypeArtifactId='archetype-id' -DarchetypeVersion=1.0`
 
+The packaging type is required, so it is necessary to provide one of the EasyPack packaging: jzip, jtar or jtargz.
+
+After creation, a build can be triggered, then the final artifact can be unpacked, and the application run by using the bin/start script.
+
 ###Archetypes
 
 * _**easypack-archetype-quickstart**_: for quick starting a project, creates the folders, a configured pom and a Start class.
