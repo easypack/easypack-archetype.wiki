@@ -10,6 +10,6 @@ All archetypes create a Java project with a configured pom (including minimum re
 
 * _**easypack-archetype-jetty**_: creates a project that uses an [embedded Jetty](http://www.eclipse.org/jetty/documentation/current/embedding-jetty.html), with a configured pom including the minimum required dependencies and a Start class that runs the jetty container with a Servlet example.
 
-* _**easypack-archetype-tomcat**_: creates a project that uses an embedded Tomcat, with a configured pom including the minimum required dependencies and a Start class that runs the Tomcat container with a Servlet example.
+* _**easypack-archetype-tomcat**_: creates a project that uses an [embedded Tomcat](http://tomcat.apache.org/), with a configured pom including the minimum required dependencies and a Start class that runs the Tomcat container with a Servlet example.
 
 * _**easypack-archetype-undertow**_: creates a project that uses [Undertow](http://undertow.io/), with a configured pom including the minimum required dependencies and a Start class that runs the Undertow container with a Servlet example.
