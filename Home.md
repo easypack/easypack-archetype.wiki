@@ -31,3 +31,5 @@ After creation, a build can be triggered, then the final artifact can be unpacke
 `mvn archetype:generate -DarchetypeGroupId=com.github.easypack  -DarchetypeArtifactId=easypack-archetype-jetty -DarchetypeVersion=1.0`
 
 `mvn archetype:generate -DarchetypeGroupId=com.github.easypack  -DarchetypeArtifactId=easypack-archetype-tomcat -DarchetypeVersion=1.0`
+
+`mvn archetype:generate -DarchetypeGroupId=com.github.easypack  -DarchetypeArtifactId=easypack-archetype-undertow -DarchetypeVersion=1.0`
